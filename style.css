@@ -37,6 +37,8 @@ header .btn{font-size:17px;padding:7px 14px}
 .hero{display:grid;grid-template-columns:5fr 7fr;gap:48px;padding-top:64px;align-items:start}
 .lede{font-size:21px;color:var(--muted);margin-top:22px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.new{margin-top:14px;font-size:16px}
+.new a{color:var(--accl);text-underline-offset:4px}
 .shots{display:grid;gap:12px;align-content:start}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px;align-items:start}
 figure{position:relative;background:var(--panel);border:1px solid var(--line)}
