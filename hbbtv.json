@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "channels": {
     "324": "http://apptv.ccma.cat/iptv/hbbtv/current/324/",
-    "33": "http://apptv.ccma.cat/iptv/hbbtv/current/sx3/",
+    "33": "http://apptv.ccma.cat/iptv/hbbtv/current/tv3/",
     "3catinfo": "http://apptv.ccma.cat/iptv/hbbtv/current/324/",
     "antena3": "https://hbbtv.atresmedia.com/hbbtv-proxy/index.html?ch=149&c=antena3&analytics=atresmedia&target=origin&mode=hook",
     "apunt": "https://hbbtv.apuntmedia.es/",
